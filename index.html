@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Adhil — Digital Marketing Portfolio. Social media marketing, content strategy, Meta Ads and SEO projects.">
+  <meta name="theme-color" content="#101b35">
+  <title>Mohamed Adhil | Digital Marketing Portfolio</title>
+  <style>
+    :root{--navy:#101b35;--navy2:#172747;--gold:#d7b66d;--ink:#172033;--muted:#647084;--paper:#f6f7fa;--white:#fff;--line:#e5e8ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,27,53,.96);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.25rem;font-weight:850;letter-spacing:.08em}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:23px;font-size:.9rem;color:#e5e9f1}.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #52617c;color:white;border-radius:8px;padding:7px 11px}
+    .hero{background:radial-gradient(circle at 80% 20%,#263c63 0,transparent 34%),linear-gradient(125deg,var(--navy),#172747);color:white;padding:92px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px}.eyebrow{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,6vw,5.2rem);line-height:1.04;letter-spacing:-.055em;margin:17px 0}.hero h1 span{color:var(--gold)}
+    .hero p{max-width:650px;color:#d9e0ed;font-size:1.1rem}.chips{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0}.chip{border:1px solid #52617c;color:#edf1f7;padding:7px 12px;border-radius:30px;font-size:.82rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:750;font-size:.92rem;border:1px solid transparent}.primary{background:var(--gold);color:#18223a}.outline{border-color:#7c8ba5;color:white}.btn:hover{transform:translateY(-2px)}
+    .monogram{width:min(270px,65vw);aspect-ratio:1;border:1px solid rgba(215,182,109,.55);border-radius:50%;display:grid;place-items:center;margin:auto;position:relative;background:linear-gradient(145deg,rgba(255,255,255,.08),rgba(255,255,255,.015));box-shadow:0 25px 80px #080f20}
+    .monogram:before,.monogram:after{content:"";position:absolute;border:1px solid rgba(215,182,109,.28);border-radius:50%;inset:18px}.monogram:after{inset:38px}.monogram strong{font-size:5.5rem;letter-spacing:-.1em;color:var(--gold)}
+    section{padding:78px 0}.section-head{max-width:650px;margin-bottom:32px}.kicker{color:#9a762f;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.75rem}h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.15;letter-spacing:-.04em;margin:8px 0 12px}.lead{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:27px;box-shadow:0 10px 35px rgba(20,34,60,.04)}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:#f5f6f9;border-radius:12px;padding:16px}.fact b{display:block;font-size:1.15rem;color:var(--navy)}.fact small{color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:white;border:1px solid var(--line);border-radius:13px;padding:19px}.skill b{display:block;margin-bottom:4px}.skill p{margin:0;color:var(--muted);font-size:.88rem}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}.project-top{height:150px;background:linear-gradient(135deg,#172747,#344c70);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:2rem;font-weight:900;letter-spacing:.06em}.project-top.alt{background:linear-gradient(135deg,#5b3345,#b77d73);color:#fff0df}
+    .project-body{padding:23px}.tag{display:inline-block;font-size:.72rem;font-weight:800;color:#806024;background:#f7f0df;padding:5px 9px;border-radius:20px;margin-bottom:10px}.project h3{margin:0 0 8px;font-size:1.25rem}.project p{color:var(--muted);margin:0 0 13px}.project ul{padding-left:19px;margin:0;color:#465166;font-size:.9rem}
+    .note{font-size:.82rem;color:#6c7482;background:#fff9e9;border-left:3px solid var(--gold);padding:12px 14px;border-radius:0 8px 8px 0;margin-top:15px}
+    .timeline{display:grid;gap:13px}.edu{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}.edu:last-child{border:0}.edu b{display:block}.edu span{color:var(--muted);font-size:.9rem}
+    .contact{background:var(--navy);color:white}.contact .lead{color:#cbd4e3}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}.contact-card{border:1px solid #435372;border-radius:14px;padding:22px}.contact-card a{display:block;padding:9px 0;color:#f4e4bd;overflow-wrap:anywhere}.contact-card a:hover{text-decoration:underline}
+    footer{background:#0b1428;color:#9eabc0;padding:20px 0;font-size:.82rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{padding:65px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.monogram{width:190px}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;background:var(--navy);padding:18px 22px;flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.skills{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}section{padding:60px 0}}
+    @media(max-width:420px){.skills{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1100px)}.facts{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">ADHIL<span>.</span></a>
+      <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Digital Marketing Portfolio</div>
+        <h1>Hi, I'm<br><span>Mohamed Adhil.</span></h1>
+        <p>A digital marketing fresher interested in building engaging social media experiences, creating useful content and helping brands connect with their audiences.</p>
+        <div class="chips"><span class="chip">Social Media Marketing</span><span class="chip">Content Creation</span><span class="chip">Meta Ads</span><span class="chip">SEO Fundamentals</span></div>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn outline" href="#contact">Contact me</a></div>
+      </div>
+      <div class="monogram" aria-label="MA monogram"><strong>MA</strong></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">A little about me</div><h2>Curious about digital. Focused on growth.</h2><p class="lead">I have an academic background in computer applications and am developing practical skills in digital marketing. I enjoy combining creativity, planning and performance thinking to communicate a brand's value.</p></div>
+      <div class="about-grid">
+        <div class="panel"><h3>Career objective</h3><p>To begin my career in digital marketing, contribute to a creative team and strengthen my skills in social media management, paid advertising, SEO and campaign analysis through hands-on work.</p><p>I'm open to entry-level opportunities, internships and junior roles in digital marketing and social media.</p></div>
+        <div class="facts"><div class="fact"><b>Social media</b><small>Content planning & engagement</small></div><div class="fact"><b>Paid campaigns</b><small>Meta Ads & Google Ads fundamentals</small></div><div class="fact"><b>Creative</b><small>Canva & content development</small></div><div class="fact"><b>Analytics</b><small>Metrics & performance reporting</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#eef1f6">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">What I can work on</div><h2>Skills & capabilities</h2><p class="lead">A growing toolkit for planning, creating, promoting and evaluating digital content.</p></div>
+      <div class="skills">
+        <div class="skill"><b>Social Media Marketing</b><p>Platform planning, calendars and community engagement.</p></div>
+        <div class="skill"><b>Content Creation</b><p>Post ideas, captions, creative briefs and short-form video concepts.</p></div>
+        <div class="skill"><b>Meta Ads</b><p>Campaign objectives, audience planning and basic ad concepts.</p></div>
+        <div class="skill"><b>Google Ads</b><p>Search advertising fundamentals and keyword concepts.</p></div>
+        <div class="skill"><b>SEO Fundamentals</b><p>Keyword research, on-page SEO and content optimisation basics.</p></div>
+        <div class="skill"><b>Canva & Analytics</b><p>Visual content design and social media metric tracking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Selected work</div><h2>Practical projects & case studies</h2><p class="lead">Strategy-led portfolio projects that demonstrate how I approach real business marketing challenges.</p></div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top">THE CROWN</div>
+          <div class="project-body"><span class="tag">Social Media Strategy</span><h3>The Crown Carrom Academy</h3><p>A proposed Instagram marketing strategy for a children's carrom coaching academy.</p><ul><li>Defined parent and student audience segments.</li><li>Planned a 30-day content calendar with Reels, Stories and carousels.</li><li>Developed a Problem–Solution–Results framework.</li><li>Outlined a local Meta Ads test for admission enquiries.</li></ul><div class="note"><b>Measurement note:</b> Reach, follower, enquiry and admission numbers are proposed targets, not verified campaign results.</div></div>
+        </article>
+        <article class="project">
+          <div class="project-top alt">CHANDRIKA</div>
+          <div class="project-body"><span class="tag">Retail Content Marketing</span><h3>Chandrika Collections</h3><p>A practical social media concept for a women's clothing retail brand.</p><ul><li>Outlined product-led Instagram content ideas.</li><li>Planned promotional posts and offer messaging.</li><li>Explored a balance of useful, entertaining and sales-focused content.</li><li>Identified engagement and enquiry metrics to monitor.</li></ul><div class="note"><b>Project note:</b> This portfolio entry describes strategy and campaign concepts; performance figures have not been claimed.</div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="background:#eef1f6">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Education</div><h2>Learning foundation</h2></div>
+      <div class="panel timeline">
+        <div class="edu"><div><b>Bachelor of Computer Applications (BCA)</b><span>Undergraduate degree</span></div><strong>2024</strong></div>
+        <div class="edu"><div><b>Diploma in Computer Engineering</b><span>Diploma</span></div><strong>2018</strong></div>
+        <div class="edu"><div><b>Advanced Digital Marketing Course</b><span>Professional training</span></div><strong>2026</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div><div class="kicker">Let's connect</div><h2>Have an opportunity or project?</h2><p class="lead">I'm interested in entry-level digital marketing and social media opportunities. Feel free to get in touch.</p></div>
+      <div class="contact-card">
+        <b>Mohamed Adhil</b>
+        <a href="mailto:md.adhil623@gmail.com">md.adhil623@gmail.com</a>
+        <a href="https://www.linkedin.com/in/mohamed-adhil-711315420/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
+        <a href="mailto:md.adhil623@gmail.com?subject=Digital%20Marketing%20Opportunity">Email me about an opportunity ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Mohamed Adhil. All rights reserved.</span><span>Digital Marketing Portfolio</span></div></footer>
+<script>
+  const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

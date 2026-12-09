@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mohamed Adhil — Digital Marketing Portfolio
 
-<!--
-**carromboy6/carromboy6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A responsive, static portfolio website ready for GitHub Pages.
 
-Here are some ideas to get you started:
+## Publish with GitHub Pages
+1. Create a public GitHub repository named `YOUR-USERNAME.github.io` (replace with your GitHub username).
+2. Upload `index.html` to the repository root and commit the change.
+3. Open **Settings → Pages**. If needed, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
+4. Your website will be available at `https://YOUR-USERNAME.github.io` after GitHub finishes publishing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The project is static HTML/CSS/JavaScript and does not require a build step.
+
+## Before sharing with recruiters
+- Verify the education/course details and update any wording that needs correction.
+- Add actual work samples, post designs, campaign links and certificates when available.
+- The Crown Carrom Academy figures are proposed targets, not actual campaign results.
